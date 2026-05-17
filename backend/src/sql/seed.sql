@@ -1,0 +1,9 @@
+﻿-- Exemplu de seed manual:
+-- INSERT INTO admins(username, password_hash, role)
+-- VALUES ('admin', '<PASTE_HASH_HERE>', 'admin');
+--
+-- INSERT INTO admins(username, password_hash, role)
+-- VALUES ('manager', '<PASTE_HASH_HERE>', 'manager');
+--
+-- Pentru hash:
+-- node -e "import bcrypt from 'bcrypt'; bcrypt.hash('Admin123!',10).then(h=>console.log(h))"
